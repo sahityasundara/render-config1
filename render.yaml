@@ -1,0 +1,5 @@
+databases:
+  - name: treasureofideas-mongo
+    databaseName: treasureofideas
+    mongoDBVersion: "5.0"
+    plan: free
